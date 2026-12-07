@@ -105,6 +105,8 @@
             .then(function (r) { return r.ok ? r.json() : null; })
             .then(function (d) {
               if (!d) return;
+              var n = parseInt(String(d.count).replace(/\D/g, ''), 10);
+              if (n < 1000) return;
               document.querySelector('.view-count-number').textContent = d.count;
               document.querySelector('.view-count').style.display = '';
             })
