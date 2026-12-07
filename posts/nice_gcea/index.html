@@ -42,8 +42,10 @@
 
 
 
-</head>
-<body >
+
+<script data-goatcounter="https://avishvj.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+</head><body >
         
 <div id="layout" class="pure-g">
   <article class="pure-u-1">
@@ -83,18 +85,32 @@
     
       <span class="content-meta">
         
-    
-            
+
         
           <i class="fa fa-calendar"></i>
           &nbsp;Jan 13, 2025
         
-    
+
         
           &nbsp;<i class="fa fa-clock-o"></i>
           &nbsp;18 min read
         
-    
+
+        <span class="view-count" style="display:none">
+          &nbsp;<i class="fa fa-eye"></i>
+          &nbsp;<span class="view-count-number"></span> views
+        </span>
+        <script>
+          fetch('https://avishvj.goatcounter.com/counter/' + encodeURIComponent('\/posts\/nice_gcea\/') + '.json')
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (d) {
+              if (!d) return;
+              document.querySelector('.view-count-number').textContent = d.count;
+              document.querySelector('.view-count').style.display = '';
+            })
+            .catch(function () {});
+        </script>
+
         
           <br>
           <i class="fa fa-tags"> </i>
@@ -227,61 +243,7 @@
 </span></span><span class="line"><span class="cl">}
 </span></span></code></pre></div></section>
     <section>
-      <footer class="page-footer">
-		<hr>
-
-    <div class="previous-post" style="display:inline-block;">
       
-      <a class="link-reverse" href="http://avishvj.github.io/posts/nonfiction18to20/?ref=footer">« Short notes on 10 non-fiction books, 2018-2020</a>
-      
-    </div>
-
-    <div class="next-post", style="display:inline-block;float:right;">
-      
-      <a class="link-reverse" href="http://avishvj.github.io/posts/nplb_cheatsheets/?ref=footer">Cheatsheets on US pharma and insurance reform »</a>
-      
-    </div>
-
-		<ul class="page-footer-menu">
-
-      
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-      
-      
-        <li><a href="https://x.com/avishvj"> X</a></li>
-      
-        <li><a href="https://uk.linkedin.com/in/avish-vijayaraghavan"> LinkedIn</a></li>
-      
-        <li><a href="https://substack.com/@avishvj"> Substack</a></li>
-      
-		</ul>
-
-  
-</div>
-</footer>
-
     </section>
   </article>
 </div>

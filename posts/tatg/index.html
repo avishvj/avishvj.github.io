@@ -31,8 +31,10 @@
 
 
 
-</head>
-<body >
+
+<script data-goatcounter="https://avishvj.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+</head><body >
         
 <div id="layout" class="pure-g">
   <article class="pure-u-1">
@@ -72,18 +74,32 @@
     
       <span class="content-meta">
         
-    
-            
+
         
           <i class="fa fa-calendar"></i>
           &nbsp;Jan 23, 2023
         
-    
+
         
           &nbsp;<i class="fa fa-clock-o"></i>
           &nbsp;8 min read
         
-    
+
+        <span class="view-count" style="display:none">
+          &nbsp;<i class="fa fa-eye"></i>
+          &nbsp;<span class="view-count-number"></span> views
+        </span>
+        <script>
+          fetch('https://avishvj.goatcounter.com/counter/' + encodeURIComponent('\/posts\/tatg\/') + '.json')
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (d) {
+              if (!d) return;
+              document.querySelector('.view-count-number').textContent = d.count;
+              document.querySelector('.view-count').style.display = '';
+            })
+            .catch(function () {});
+        </script>
+
         
           <br>
           <i class="fa fa-tags"> </i>
@@ -122,61 +138,7 @@
 <p>What social media has given to us in quick transmission of messages, it can easily take back in amplification of misinformation and creation of echo chambers. But with a digitally-literate populace, we can notice the negative patterns and bad faith actors, understand what’s required for real impact, and realise the full potential of social media.</p>
 </section>
     <section>
-      <footer class="page-footer">
-		<hr>
-
-    <div class="previous-post" style="display:inline-block;">
       
-      <a class="link-reverse" href="http://avishvj.github.io/posts/rudin/?ref=footer">« Reflections on Rudin&#39;s interpretability classic</a>
-      
-    </div>
-
-    <div class="next-post", style="display:inline-block;float:right;">
-      
-      <a class="link-reverse" href="http://avishvj.github.io/posts/blackbox/?ref=footer">Stuck between two black boxes »</a>
-      
-    </div>
-
-		<ul class="page-footer-menu">
-
-      
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-
-      
-      
-      
-        <li><a href="https://x.com/avishvj"> X</a></li>
-      
-        <li><a href="https://uk.linkedin.com/in/avish-vijayaraghavan"> LinkedIn</a></li>
-      
-        <li><a href="https://substack.com/@avishvj"> Substack</a></li>
-      
-		</ul>
-
-  
-</div>
-</footer>
-
     </section>
   </article>
 </div>
