@@ -6,7 +6,16 @@
     <description>Recent content in Categories on Avish Vijayaraghavan</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 11 Dec 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://avishvj.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://avishvj.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>technosociology</title>
+      <link>http://avishvj.github.io/categories/technosociology/</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://avishvj.github.io/categories/technosociology/</guid>
+      <description></description>
+    </item>
+    
     <item>
       <title>book summary</title>
       <link>http://avishvj.github.io/categories/book-summary/</link>
@@ -125,15 +134,6 @@
     </item>
     
     <item>
-      <title>technosocial dynamics</title>
-      <link>http://avishvj.github.io/categories/technosocial-dynamics/</link>
-      <pubDate>Sun, 10 Aug 2025 00:00:00 +0000</pubDate>
-      
-      <guid>http://avishvj.github.io/categories/technosocial-dynamics/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>brexit</title>
       <link>http://avishvj.github.io/categories/brexit/</link>
       <pubDate>Sun, 25 May 2025 00:00:00 +0000</pubDate>
@@ -229,6 +229,15 @@
       <pubDate>Mon, 08 Apr 2024 00:00:00 +0000</pubDate>
       
       <guid>http://avishvj.github.io/categories/biomedicine/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>technosocial dynamics</title>
+      <link>http://avishvj.github.io/categories/technosocial-dynamics/</link>
+      <pubDate>Mon, 08 Apr 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://avishvj.github.io/categories/technosocial-dynamics/</guid>
       <description></description>
     </item>
     
